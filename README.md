@@ -355,3 +355,5 @@ npm run verify
 ---
 
 <p align="center"><sub>把想法做成真的能玩的东西，然后把每一步说清楚。</sub></p>
+
+[![powered by dsh](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
