@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-ff9f4a.svg"></a>
-  <img alt="Node.js >= 20" src="https://img.shields.io/badge/Node.js-%3E%3D20-5fa04e.svg">
+  <img alt="Node.js 20 or newer" src="https://img.shields.io/badge/Node.js-20%2B-5fa04e.svg">
   <img alt="DSH ^0.4.0-rc.2" src="https://img.shields.io/badge/DSH-%5E0.4.0--rc.2-0e3332.svg">
   <img alt="Python 3.10+ for scripts" src="https://img.shields.io/badge/Python-3.10%2B%20for%20scripts-3776ab.svg">
 </p>
