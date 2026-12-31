@@ -1,0 +1,72 @@
+{
+  "name": "dsh-douyin-game-studio",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "DeepSeek Harness Host 技能插件：抖音小站互动内容从玩法、实现、BGM 与开源字体合规到分层测试、封面与上架交付的完整技能包，内置原创音频合成、素材授权检查与交付审计脚本。",
+  "main": "lib/index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "skills",
+    "docs",
+    "locale",
+    "scripts",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "check": "node --check lib/index.js && node --check scripts/export-skill.mjs",
+    "test": "node --test test/*.test.mjs",
+    "export:skill": "node scripts/export-skill.mjs",
+    "check:export": "node scripts/export-skill.mjs --check",
+    "verify": "npm run check && npm run export:skill && npm test && npm run check:export"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis-plugin",
+    "skill",
+    "douyin",
+    "xiaozhan",
+    "html5-game",
+    "canvas",
+    "game-development",
+    "game-testing",
+    "bgm",
+    "sfx",
+    "audio",
+    "font-license",
+    "ofl",
+    "asset-licensing",
+    "cover",
+    "release"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.4.0-rc.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lw24-1936/dsh-douyin-game-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lw24-1936/dsh-douyin-game-studio/issues"
+  },
+  "homepage": "https://github.com/lw24-1936/dsh-douyin-game-studio#readme",
+  "author": "lw24-1936",
+  "license": "MIT"
+}

@@ -1,0 +1,44 @@
+{
+  "project": "replace-with-game-id",
+  "stage": "0-intake",
+  "stage_options": [
+    "0-intake",
+    "1-design",
+    "2-technical-slice",
+    "3-content-polish",
+    "4-audio-assets",
+    "5-verification",
+    "6-release-kit",
+    "7-publish-authorized"
+  ],
+  "updated_at": "",
+  "version": "0.1.0",
+  "build": {
+    "source_path": "project/",
+    "git_commit": null,
+    "zip_path": null,
+    "zip_sha256": null,
+    "zip_bytes": null
+  },
+  "gates": {
+    "engine_tests": "not_run",
+    "layout_tests": "not_run",
+    "official_check": "not_run",
+    "official_pack": "not_run",
+    "headless_selftest_feed": "not_run",
+    "headless_selftest_detail_cold": "not_run",
+    "visual_review": "not_run",
+    "audio_review": "not_run",
+    "asset_license_check": "not_run",
+    "delivery_audit": "not_run",
+    "real_device": "not_run"
+  },
+  "game_loop": {
+    "budget": 8,
+    "used": 0,
+    "last_pass": ""
+  },
+  "blockers": [],
+  "not_covered": [],
+  "next_action": ""
+}

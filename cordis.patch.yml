@@ -1,0 +1,6 @@
+# DSH profile bundle patch: insert one Host-only plugin row.
+# The plugin registers the bundled `douyin-game-studio` skill through the `skills` service.
+- insert:
+    - id: dsh-douyin-game-studio
+      name: dsh-douyin-game-studio
+      config: {}

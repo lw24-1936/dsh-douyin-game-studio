@@ -1,0 +1,6 @@
+{
+  "_readme": "复制本文件为 licensing/asset-license-manifest.json 并逐项填写。path/license_file 默认相对项目根目录（或用 --project-dir 指定）。字体仅接受 OFL-1.1/Apache-2.0/MIT/CC0-1.0/BSD-3-Clause 等开源免费商用许可；不要用自定义免费商用/NC/ND/无许可证字体。generated=true 仍需来源、许可与许可证记录。",
+  "project": "replace-with-game-id",
+  "version": "1.0.0",
+  "assets": []
+}
