@@ -91,7 +91,7 @@ plugin_manager { action: "install_bundle", target: "E:\\path\\to\\dsh-douyin-gam
 
 ```powershell
 & "D:\Program Files\DeepSeek Harness\resources\runtime\cli\bin\dsh.cmd" `
-  plugin --profile desktop add github:lw24-1936/dsh-douyin-game-studio
+  plugin --profile desktop add git+https://github.com/lw24-1936/dsh-douyin-game-studio.git
 ```
 
 本地开发可直接链接目录：
